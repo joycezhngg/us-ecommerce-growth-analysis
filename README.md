@@ -4,6 +4,11 @@
 A statistical analysis of U.S. e-commerce and retail sales 
 using 23 quarterly observations from Q1 2021 to Q3 2026.
 
+## Project Files
+
+- [Excel Analysis Workbook](ecommerce_analysis.xlsx)
+- [Final Statistical Analysis Report](final_report.pdf)
+
 ## Tools and Methods
 
 - Microsoft Excel
